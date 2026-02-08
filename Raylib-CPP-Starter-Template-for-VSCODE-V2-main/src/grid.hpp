@@ -13,6 +13,7 @@ class Grid{
         int GetRows() {return rows;}
         int GetColumns() {return columns;}
         void FillRandom();
+        void ClearAll();
     private:
         int rows; 
         int columns;

@@ -13,6 +13,11 @@ void Simulation::SetCellValue(int row, int column, int value){
 
 }
 
+int Simulation::GetCellValue(int row, int column)
+{
+    return grid.GetValue(row, column);
+}
+
 int Simulation::CountLiveNeighbours(int row, int column)
 {
     int liveNeighbours = 0;
@@ -66,3 +71,12 @@ void Simulation::Update(){
     grid = tempGrid;
 }
 
+void Simulation::Blank()
+{
+    grid.ClearAll();
+}
+
+void Simulation::Randomize()
+{
+    grid.FillRandom();
+}

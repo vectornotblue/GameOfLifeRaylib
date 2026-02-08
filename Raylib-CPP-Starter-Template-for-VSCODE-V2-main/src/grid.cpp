@@ -9,7 +9,7 @@ void Grid::Draw()
             if (cells[row][column] == 0){
                 color = Color{50,50,50,255};
             }
-            DrawRectangle(column * cellSize, row * cellSize, cellSize-1,  cellSize-1, color);
+            DrawRectangle(column * cellSize, row * cellSize + 50, cellSize-1,  cellSize-1, color);
         }
     }
 }
@@ -46,6 +46,15 @@ void Grid::FillRandom(){
                 cells[row][column] = 0;
             }
             
+        }
+    }
+}
+
+void Grid::ClearAll()
+{
+    for(int row = 0; row < rows; row++){
+        for (int column = 0; column < columns; column++){
+            cells[row][column] = 0;
         }
     }
 }
